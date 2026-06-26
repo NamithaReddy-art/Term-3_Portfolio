@@ -1,0 +1,9 @@
+function Footer() {
+  return (
+    <footer className="footer">
+      <p>© My Portfolio 2026</p>
+    </footer>
+  );
+}
+
+export default Footer;
